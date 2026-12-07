@@ -14,8 +14,8 @@ calculate_love_score("Kanye West", "Kim Kardashian")
 Example Output:
 42 '''
 #-----------------------------------------------------------------------------------------"
-def calculate_love_score(name1, name2):
-    combined_names = (name1 + name2).lower()
+def calculate_love_score(name_1, name_2):
+    combined_names = (name_1 + name_2).lower()
     
     true_total = 0
     love_total = 0
